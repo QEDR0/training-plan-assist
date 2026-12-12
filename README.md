@@ -1,3 +1,4 @@
+Eryk Zając s481246
 ## Project Brief
 
 - **Project title:** Training Plan Assistant
