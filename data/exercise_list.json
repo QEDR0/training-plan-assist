@@ -1,0 +1,993 @@
+[
+  {
+    "id": "barbell_flat_bench_press",
+    "name": "Barbell Flat Bench Press",
+    "required_equipment": [
+      "barbell",
+      "flat_bench",
+      "rack"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "dumbbell_flat_bench_press",
+    "name": "Dumbbell Flat Bench Press",
+    "required_equipment": [
+      "dumbbells",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "barbell_incline_bench_press",
+    "name": "Barbell Incline Bench Press",
+    "required_equipment": [
+      "barbell",
+      "incline_bench",
+      "rack"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "dumbbell_incline_bench_press",
+    "name": "Dumbbell Incline Bench Press",
+    "required_equipment": [
+      "dumbbells",
+      "incline_bench"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "dumbbell_fly",
+    "name": "Dumbbell Fly",
+    "required_equipment": [
+      "dumbbells",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "chest_isolation",
+    "secondary_muscles": [
+      "front_deltoids"
+    ]
+  },
+  {
+    "id": "pec_deck_fly",
+    "name": "Pec Deck Fly",
+    "required_equipment": [
+      "pec_deck_machine"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "chest_isolation",
+    "secondary_muscles": [
+      "front_deltoids"
+    ]
+  },
+  {
+    "id": "push_up",
+    "name": "Push-Up",
+    "required_equipment": [],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "decline_push_up",
+    "name": "Decline Push-Up",
+    "required_equipment": [
+      "raised_support"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "incline_push_up",
+    "name": "Incline Push-Up",
+    "required_equipment": [
+      "raised_support"
+    ],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "one_handed_push_up",
+    "name": "One-Handed Push-Up",
+    "required_equipment": [],
+    "primary_muscles": [
+      "chest"
+    ],
+    "movement_pattern": "horizontal_push",
+    "secondary_muscles": [
+      "front_deltoids",
+      "triceps"
+    ]
+  },
+
+  {
+    "id": "barbell_overhead_press",
+    "name": "Barbell Overhead Press",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "front_deltoids"
+    ],
+    "movement_pattern": "vertical_push",
+    "secondary_muscles": [
+      "lateral_deltoids",
+      "triceps"
+    ]
+  },
+  {
+    "id": "dumbbell_overhead_press",
+    "name": "Dumbbell Overhead Press",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "front_deltoids"
+    ],
+    "movement_pattern": "vertical_push",
+    "secondary_muscles": [
+      "lateral_deltoids",
+      "triceps"
+    ]
+  },
+
+  {
+    "id": "dumbbell_lateral_raise",
+    "name": "Dumbbell Lateral Raise",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "machine_lateral_raise",
+    "name": "Machine Lateral Raise",
+    "required_equipment": [
+      "lateral_raise_machine"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "chest_expander_lateral_raise",
+    "name": "Chest Expander Lateral Raise",
+    "required_equipment": [
+      "chest_expander"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "barbell_upright_row",
+    "name": "Barbell Upright Row",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "biceps",
+      "front_deltoids"
+    ]
+  },
+  {
+    "id": "ez_bar_upright_row",
+    "name": "EZ Bar Upright Row",
+    "required_equipment": [
+      "ez_bar"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "biceps",
+      "front_deltoids"
+    ]
+  },
+  {
+    "id": "super_ez_bar_upright_row",
+    "name": "Super EZ Bar Upright Row",
+    "required_equipment": [
+      "super_ez_bar"
+    ],
+    "primary_muscles": [
+      "lateral_deltoids",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "biceps",
+      "front_deltoids"
+    ]
+  },
+
+  {
+    "id": "reverse_pec_deck_reverse_fly",
+    "name": "Reverse Pec Deck Reverse Fly",
+    "required_equipment": [
+      "pec_deck_machine"
+    ],
+    "primary_muscles": [
+      "rear_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "trapezius_rhomboids"
+    ]
+  },
+  {
+    "id": "chest_expander_reverse_fly",
+    "name": "Chest Expander Reverse Fly",
+    "required_equipment": [
+      "chest_expander"
+    ],
+    "primary_muscles": [
+      "rear_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "trapezius_rhomboids"
+    ]
+  },
+  {
+    "id": "dumbbell_reverse_fly",
+    "name": "Dumbbell Reverse Fly",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "rear_deltoids"
+    ],
+    "movement_pattern": "shoulder_isolation",
+    "secondary_muscles": [
+      "trapezius_rhomboids"
+    ]
+  },
+
+  {
+    "id": "pronated_grip_pull_up",
+    "name": "Pull-Up",
+    "required_equipment": [
+      "pull_up_bar"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "biceps",
+      "trapezius_rhomboids",
+      "forearms"
+    ]
+  },
+  {
+    "id": "supinated_grip_pull_up",
+    "name": "Chin-Up",
+    "required_equipment": [
+      "pull_up_bar"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "biceps",
+      "trapezius_rhomboids",
+      "forearms"
+    ]
+  },
+  {
+    "id": "neutral_grip_pull_up",
+    "name": "Neutral Grip Pull-Up",
+    "required_equipment": [
+      "pull_up_bar"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "biceps",
+      "trapezius_rhomboids",
+      "forearms"
+    ]
+  },
+  {
+    "id": "cable_lat_pulldown",
+    "name": "Cable Lat Pulldown",
+    "required_equipment": [
+      "cable_machine"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "biceps",
+      "trapezius_rhomboids"
+    ]
+  },
+  {
+    "id": "machine_lat_pulldown",
+    "name": "Machine Lat Pulldown",
+    "required_equipment": [
+      "lat_pulldown_machine"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "biceps",
+      "trapezius_rhomboids"
+    ]
+  },
+  {
+    "id": "dumbbell_pullover",
+    "name": "Dumbbell Pullover",
+    "required_equipment": [
+      "dumbbells",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "barbell_pullover",
+    "name": "Barbell Pullover",
+    "required_equipment": [
+      "barbell",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "ez_bar_pullover",
+    "name": "EZ Bar Pullover",
+    "required_equipment": [
+      "ez_bar",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "super_ez_bar_pullover",
+    "name": "Super EZ Bar Pullover",
+    "required_equipment": [
+      "super_ez_bar",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "lats_teres"
+    ],
+    "movement_pattern": "vertical_pull",
+    "secondary_muscles": [
+      "chest"
+    ]
+  },
+  {
+    "id": "dumbbell_bent_over_row",
+    "name": "Dumbbell Bent-Over Row",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "lats_teres",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "secondary_muscles": [
+      "rear_deltoids",
+      "biceps",
+      "spinal_erectors"
+    ]
+  },
+  {
+    "id": "barbell_bent_over_row",
+    "name": "Barbell Bent-Over Row",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "lats_teres",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "secondary_muscles": [
+      "rear_deltoids",
+      "biceps",
+      "spinal_erectors"
+    ]
+  },
+  {
+    "id": "machine_row",
+    "name": "Machine Row",
+    "required_equipment": [
+      "row_machine"
+    ],
+    "primary_muscles": [
+      "lats_teres",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "secondary_muscles": [
+      "rear_deltoids",
+      "biceps"
+    ]
+  },
+  {
+    "id": "cable_row",
+    "name": "Cable Row",
+    "required_equipment": [
+      "cable_machine"
+    ],
+    "primary_muscles": [
+      "lats_teres",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "secondary_muscles": [
+      "rear_deltoids",
+      "biceps"
+    ]
+  },
+  {
+    "id": "inverted_row",
+    "name": "Inverted Row",
+    "required_equipment": [
+      "low_bar_or_equivalent"
+    ],
+    "primary_muscles": [
+      "lats_teres",
+      "trapezius_rhomboids"
+    ],
+    "movement_pattern": "horizontal_pull",
+    "secondary_muscles": [
+      "rear_deltoids",
+      "biceps"
+    ]
+  },
+
+  {
+    "id": "cable_triceps_pushdown",
+    "name": "Cable Triceps Pushdown",
+    "required_equipment": [
+      "cable_machine"
+    ],
+    "primary_muscles": [
+      "triceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "barbell_overhead_triceps_extension",
+    "name": "Barbell Overhead Triceps Extension",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "triceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "dumbbell_overhead_triceps_extension",
+    "name": "Dumbbell Overhead Triceps Extension",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "triceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "cable_overhead_triceps_extension",
+    "name": "Cable Overhead Triceps Extension",
+    "required_equipment": [
+      "cable_machine"
+    ],
+    "primary_muscles": [
+      "triceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "chest_expander_overhead_triceps_extension",
+    "name": "Chest Expander Overhead Triceps Extension",
+    "required_equipment": [
+      "chest_expander"
+    ],
+    "primary_muscles": [
+      "triceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+
+  {
+    "id": "barbell_standing_curl",
+    "name": "Barbell Standing Curl",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "ez_bar_standing_curl",
+    "name": "EZ Bar Standing Curl",
+    "required_equipment": [
+      "ez_bar"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "super_ez_bar_standing_curl",
+    "name": "Super EZ Bar Standing Curl",
+    "required_equipment": [
+      "super_ez_bar"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "dumbbell_standing_curl",
+    "name": "Dumbbell Standing Curl",
+    "required_equipment": [
+      "dumbbells"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "barbell_preacher_curl",
+    "name": "Barbell Preacher Curl",
+    "required_equipment": [
+      "barbell",
+      "preacher_bench"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "ez_bar_preacher_curl",
+    "name": "EZ Bar Preacher Curl",
+    "required_equipment": [
+      "ez_bar",
+      "preacher_bench"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "super_ez_bar_preacher_curl",
+    "name": "Super EZ Bar Preacher Curl",
+    "required_equipment": [
+      "super_ez_bar",
+      "preacher_bench"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "dumbbell_preacher_curl",
+    "name": "Dumbbell Preacher Curl",
+    "required_equipment": [
+      "dumbbells",
+      "preacher_bench"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "incline_dumbbell_curl",
+    "name": "Incline Dumbbell Curl",
+    "required_equipment": [
+      "dumbbells",
+      "incline_bench"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "cable_curl",
+    "name": "Cable Curl",
+    "required_equipment": [
+      "cable_machine"
+    ],
+    "primary_muscles": [
+      "biceps"
+    ],
+    "movement_pattern": "arm_isolation",
+    "secondary_muscles": []
+  },
+
+  {
+    "id": "barbell_back_squat",
+    "name": "Barbell Back Squat",
+    "required_equipment": [
+      "barbell",
+      "rack"
+    ],
+    "primary_muscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "movement_pattern": "squat",
+    "secondary_muscles": [
+      "spinal_erectors"
+    ]
+  },
+  {
+    "id": "hack_squat",
+    "name": "Hack Squat",
+    "required_equipment": [
+      "hack_squat_machine"
+    ],
+    "primary_muscles": [
+      "quadriceps"
+    ],
+    "movement_pattern": "squat",
+    "secondary_muscles": []
+  },
+  {
+    "id": "leg_press",
+    "name": "Leg Press",
+    "required_equipment": [
+      "leg_press_machine"
+    ],
+    "primary_muscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "movement_pattern": "leg_press",
+    "secondary_muscles": []
+  },
+  {
+    "id": "machine_leg_extension",
+    "name": "Machine Leg Extension",
+    "required_equipment": [
+      "leg_extension_machine"
+    ],
+    "primary_muscles": [
+      "quadriceps"
+    ],
+    "movement_pattern": "leg_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "bodyweight_squat",
+    "name": "Bodyweight Squat",
+    "required_equipment": [],
+    "primary_muscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "movement_pattern": "squat",
+    "secondary_muscles": []
+  },
+  {
+    "id": "pistol_squat",
+    "name": "Pistol Squat",
+    "required_equipment": [],
+    "primary_muscles": [
+      "quadriceps",
+      "glutes"
+    ],
+    "movement_pattern": "squat",
+    "secondary_muscles": []
+  },
+
+  {
+    "id": "conventional_deadlift",
+    "name": "Conventional Deadlift",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "secondary_muscles": [
+      "spinal_erectors",
+      "quadriceps"
+    ]
+  },
+  {
+    "id": "sumo_deadlift",
+    "name": "Sumo Deadlift",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "glutes",
+      "hamstrings"
+    ],
+    "movement_pattern": "hip_hinge",
+    "secondary_muscles": [
+      "spinal_erectors",
+      "quadriceps"
+    ]
+  },
+
+  {
+    "id": "romanian_deadlift",
+    "name": "Romanian Deadlift",
+    "required_equipment": [
+      "barbell"
+    ],
+    "primary_muscles": [
+      "hamstrings",
+      "glutes"
+    ],
+    "movement_pattern": "hip_hinge",
+    "secondary_muscles": [
+      "spinal_erectors"
+    ]
+  },
+  {
+    "id": "seated_hamstring_curl",
+    "name": "Seated Hamstring Curl",
+    "required_equipment": [
+      "seated_leg_curl_machine"
+    ],
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "leg_isolation",
+    "secondary_muscles": []
+  },
+  {
+    "id": "lying_hamstring_curl",
+    "name": "Lying Hamstring Curl",
+    "required_equipment": [
+      "lying_leg_curl_machine"
+    ],
+    "primary_muscles": [
+      "hamstrings"
+    ],
+    "movement_pattern": "leg_isolation",
+    "secondary_muscles": []
+  },
+
+  {
+    "id": "sit_up",
+    "name": "Sit-Up",
+    "required_equipment": [],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+  {
+    "id": "decline_sit_up",
+    "name": "Decline Sit-Up",
+    "required_equipment": [
+      "decline_bench"
+    ],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+  {
+    "id": "hanging_knee_raise",
+    "name": "Hanging Knee Raise",
+    "required_equipment": [
+      "pull_up_bar"
+    ],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+  {
+    "id": "captains_chair_knee_raise",
+    "name": "Captains Chair Knee Raise",
+    "required_equipment": [
+      "captains_chair"
+    ],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+  {
+    "id": "hanging_leg_raise",
+    "name": "Hanging Leg Raise",
+    "required_equipment": [
+      "pull_up_bar"
+    ],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+  {
+    "id": "captains_chair_leg_raise",
+    "name": "Captains Chair Leg Raise",
+    "required_equipment": [
+      "captains_chair"
+    ],
+    "primary_muscles": [
+      "abdominals"
+    ],
+    "movement_pattern": "core",
+    "secondary_muscles": []
+  },
+
+  {
+    "id": "dumbbells_forearm_flexion_over_bench",
+    "name": "Dumbbell Forearm Flexion Over Bench",
+    "required_equipment": [
+      "dumbbells",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "movement_pattern": "wrist_flexion"
+  },
+  {
+    "id": "dumbbells_forearm_extension_over_bench",
+    "name": "Dumbbell Forearm Extension Over Bench",
+    "required_equipment": [
+      "dumbbells",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "movement_pattern": "wrist_extension"
+  },
+  {
+    "id": "ez_bar_forearm_flexion_over_bench",
+    "name": "EZ Bar Forearm Flexion Over Bench",
+    "required_equipment": [
+      "ez_bar",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "movement_pattern": "wrist_flexion"
+  },
+  {
+    "id": "ez_bar_forearm_extension_over_bench",
+    "name": "EZ Bar Forearm Extension Over Bench",
+    "required_equipment": [
+      "ez_bar",
+      "flat_bench"
+    ],
+    "primary_muscles": [
+      "forearms"
+    ],
+    "secondary_muscles": [],
+    "movement_pattern": "wrist_extension"
+  }
+]

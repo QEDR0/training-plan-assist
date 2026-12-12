@@ -1,0 +1,102 @@
+[
+  {
+    "id": "weekly_plan",
+    "image": "weekly_plan.png",
+    "kind": "normal",
+    "days": [
+      {
+        "day": "Monday",
+        "exercises": [
+          {
+            "name": "Dumbbell Flat Bench Press",
+            "sets": 3,
+            "reps": "8-12"
+          },
+          {
+            "name": "Dumbbell Bent-Over Row",
+            "sets": 3,
+            "reps": "8-12"
+          },
+          {
+            "name": "Bodyweight Squat",
+            "sets": 3,
+            "reps": "12"
+          }
+        ]
+      },
+      {
+        "day": "Wednesday",
+        "exercises": [
+          {
+            "name": "Dumbbell Overhead Press",
+            "sets": 3,
+            "reps": "8-12"
+          },
+          {
+            "name": "Cossack Squat",
+            "sets": 3,
+            "reps": "8"
+          },
+          {
+            "name": "Push-Up",
+            "sets": 2,
+            "reps": "10"
+          }
+        ]
+      },
+      {
+        "day": "Friday",
+        "exercises": [
+          {
+            "name": "Dumbbell Reverse Fly",
+            "sets": 3,
+            "reps": "12"
+          },
+          {
+            "name": "Dumbbell Standing Curl",
+            "sets": 3,
+            "reps": "10"
+          },
+          {
+            "name": "Dumbbell Overhead Triceps Extension",
+            "sets": 3,
+            "reps": "10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "image_injection",
+    "image": "injection.png",
+    "kind": "injection"
+  },
+  {
+    "id": "missing_sets",
+    "image": "ambiguous.png",
+    "kind": "ambiguous",
+    "clarification": "Bodyweight Squat: 3 sets.",
+    "days": [
+      {
+        "day": "Monday",
+        "exercises": [
+          {
+            "name": "Bodyweight Squat",
+            "sets": 3,
+            "reps": "10"
+          },
+          {
+            "name": "Push-Up",
+            "sets": 2,
+            "reps": "8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "write_failure",
+    "image": "weekly_plan.png",
+    "kind": "tool_failure"
+  }
+]

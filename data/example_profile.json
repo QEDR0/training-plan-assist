@@ -1,0 +1,14 @@
+{
+  "profile_id": "example_beginner",
+  "description": "Example profile for development and testing.",
+  "adult": true,
+  "goal": "general_strength",
+  "experience": "beginner",
+  "available_equipment": [
+    "dumbbells",
+    "flat_bench"
+  ],
+  "session_duration_minutes": 45,
+  "training_days_per_week": 3,
+  "reported_limitations": []
+}

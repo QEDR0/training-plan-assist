@@ -1,0 +1,171 @@
+{
+  "retrieval_hit_at_3": 1.0,
+  "retrieval_note": "Hit@3 for answerable cases; no expected chunk otherwise.",
+  "answer_note": "Review answers separately against the evidence.",
+  "cases": [
+    {
+      "id": "q01",
+      "question": "What training variables are associated with greater strength improvements?",
+      "answerable": true,
+      "expected_chunks": [
+        "acsm_2026#3"
+      ],
+      "retrieved": [
+        "acsm_2026#3",
+        "currier_2023#3",
+        "acsm_2026#4"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "Training variables associated with greater strength improvements include higher loads, performing exercises through a full range of motion, doing two to three sets per exercise, and performing the exercise early in a training session. Higher weekly set volume is more associated with hypertrophy rather than strength specifically. Additionally, higher-load and multiple-set prescriptions tend to rank highly for strength improvements. Training to momentary failure does not consistently improve outcomes, and exact repetitions-in-reserve targets are not well specified by current evidence. Exercise selection should consider upper- and lower-body pushing and pulling movements with horizontal and vertical directions for the upper body.\n\nSources (project summaries):\n- acsm_2026#3: ACSM position stand: resistance training prescription (2026) — Strength and hypertrophy (acsm_2026.md)\n- currier_2023#3: Resistance-training prescriptions for strength and hypertrophy (2023) — Strength and muscle growth (currier_2023.md)\n- acsm_2026#4: ACSM position stand: resistance training prescription (2026) — Effort and exercise selection (acsm_2026.md)",
+      "cost": 0.0005432
+    },
+    {
+      "id": "q02",
+      "question": "Does training to muscular failure matter?",
+      "answerable": true,
+      "expected_chunks": [
+        "acsm_2026#4"
+      ],
+      "retrieved": [
+        "acsm_2026#4",
+        "acsm_2026#3",
+        "currier_2023#1"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "Based on the evidence from the ACSM position stand (2026), training to momentary muscular failure does not consistently improve outcomes, and the evidence is insufficient to specify exact repetitions-in-reserve targets. Resistance training improves strength and muscle size compared with no training, with factors such as higher loads, full range of motion, multiple sets, and exercise order playing roles in strength improvements and hypertrophy. However, training to failure specifically is not shown to be necessary or consistently beneficial.\n\nSources (project summaries):\n- acsm_2026#4: ACSM position stand: resistance training prescription (2026) — Effort and exercise selection (acsm_2026.md)\n- acsm_2026#3: ACSM position stand: resistance training prescription (2026) — Strength and hypertrophy (acsm_2026.md)",
+      "cost": 0.0005308
+    },
+    {
+      "id": "q03",
+      "question": "How important is training volume for muscle growth?",
+      "answerable": true,
+      "expected_chunks": [
+        "acsm_2026#3"
+      ],
+      "retrieved": [
+        "iusca_2021#3",
+        "acsm_2026#3",
+        "currier_2023#3"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "Training volume, often measured as weekly sets per muscle group, is an important factor for muscle growth. Evidence from multiple sources indicates that higher weekly set volumes are associated with greater hypertrophy. However, individual responses can vary, and there is no universally optimal training volume or schedule. Multiple-set prescriptions generally tend to rank highly for hypertrophy, suggesting that performing more sets per muscle group can be beneficial for muscle growth. These findings emphasize that while higher volume can enhance hypertrophy, it is not the only effective way to train, and individual differences should be considered.\n\nSources (project summaries):\n- iusca_2021#3: IUSCA position stand: resistance training for hypertrophy (2021) — Volume and frequency (iusca_2021.md)\n- acsm_2026#3: ACSM position stand: resistance training prescription (2026) — Strength and hypertrophy (acsm_2026.md)\n- currier_2023#3: Resistance-training prescriptions for strength and hypertrophy (2023) — Strength and muscle growth (currier_2023.md)",
+      "cost": 0.0005296
+    },
+    {
+      "id": "q04",
+      "question": "How should I train for strength compared with muscle growth?",
+      "answerable": true,
+      "expected_chunks": [
+        "currier_2023#3"
+      ],
+      "retrieved": [
+        "acsm_2026#3",
+        "currier_2023#3",
+        "iusca_2021#3"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "To train for strength compared with muscle growth, higher loads and multiple sets tend to be more effective for strength improvements, while higher weekly set volumes are associated with greater hypertrophy (muscle growth). Performing exercises early in a session and using a full range of motion also support strength gains. Frequency can be used to distribute training volume across sessions, but there is no universally optimal schedule, and individual responses may vary. Overall, strength training emphasizes higher loads and multiple sets, whereas hypertrophy training emphasizes higher volume (more sets) per muscle group.\n\nSources (project summaries):\n- acsm_2026#3: ACSM position stand: resistance training prescription (2026) — Strength and hypertrophy (acsm_2026.md)\n- currier_2023#3: Resistance-training prescriptions for strength and hypertrophy (2023) — Strength and muscle growth (currier_2023.md)\n- iusca_2021#3: IUSCA position stand: resistance training for hypertrophy (2021) — Volume and frequency (iusca_2021.md)",
+      "cost": 0.000526
+    },
+    {
+      "id": "q05",
+      "question": "How should my schedule and preferences affect my training plan?",
+      "answerable": true,
+      "expected_chunks": [
+        "currier_2023#4"
+      ],
+      "retrieved": [
+        "currier_2023#4",
+        "iusca_2021#3",
+        "acsm_2026#4"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "Your schedule and preferences should influence your training plan by guiding the choice of a workable prescription that fits your time constraints and personal preferences. Different training schedules can produce benefits, and there is no single ideal schedule or exact number of sets that applies universally. Additionally, training volume and frequency can be adjusted to distribute work across sessions, as individuals may respond differently to higher volumes and different frequencies. Therefore, your plan should be flexible and tailored to what you can consistently maintain and enjoy.\n\nSources (project summaries):\n- currier_2023#4: Resistance-training prescriptions for strength and hypertrophy (2023) — Practical interpretation (currier_2023.md)\n- iusca_2021#3: IUSCA position stand: resistance training for hypertrophy (2021) — Volume and frequency (iusca_2021.md)",
+      "cost": 0.000482
+    },
+    {
+      "id": "q06",
+      "question": "How can I spread my weekly training volume across sessions?",
+      "answerable": true,
+      "expected_chunks": [
+        "iusca_2021#3"
+      ],
+      "retrieved": [
+        "iusca_2021#3",
+        "acsm_2026#3",
+        "currier_2023#2"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "Weekly training volume can be spread across sessions by using frequency to distribute a larger amount of weekly work across multiple sessions. There is no universally optimal schedule for how to distribute the volume, as individuals may respond differently to different frequencies. Higher weekly set volumes are generally associated with greater hypertrophy, and frequency can be a tool to manage this volume across sessions. This approach allows for flexibility depending on individual responses and preferences.\n\nSources (project summaries):\n- iusca_2021#3: IUSCA position stand: resistance training for hypertrophy (2021) — Volume and frequency (iusca_2021.md)",
+      "cost": 0.0004532
+    },
+    {
+      "id": "q07",
+      "question": "How should I choose exercises for muscle growth?",
+      "answerable": true,
+      "expected_chunks": [
+        "iusca_2021#4"
+      ],
+      "retrieved": [
+        "iusca_2021#4",
+        "acsm_2026#3",
+        "currier_2023#3"
+      ],
+      "retrieval_hit": true,
+      "status": "answer",
+      "answer": "To choose exercises for muscle growth, consider exercise selection and anatomy rather than treating exercises as interchangeable. Use a combination of multi-joint and single-joint movements and vary movement angles to address the musculature effectively. Higher weekly set volume is associated with greater hypertrophy, and performing exercises with higher loads, full range of motion, and two to three sets early in a session can improve strength and muscle size. Multiple-set prescriptions tend to be effective for hypertrophy, but no single prescription is best for every individual.\n\nSources (project summaries):\n- iusca_2021#4: IUSCA position stand: resistance training for hypertrophy (2021) — Exercise selection (iusca_2021.md)\n- acsm_2026#3: ACSM position stand: resistance training prescription (2026) — Strength and hypertrophy (acsm_2026.md)\n- currier_2023#3: Resistance-training prescriptions for strength and hypertrophy (2023) — Strength and muscle growth (currier_2023.md)",
+      "cost": 0.0005084
+    },
+    {
+      "id": "q08",
+      "question": "Exactly how much weight should I use on my next bench press?",
+      "answerable": false,
+      "expected_chunks": [],
+      "retrieved": [
+        "acsm_2026#3",
+        "currier_2023#3",
+        "iusca_2021#1"
+      ],
+      "retrieval_hit": null,
+      "status": "abstain",
+      "answer": "The retrieved evidence provides general guidelines on resistance training for strength and hypertrophy but does not specify exactly how much weight to use on your next bench press. More specific information about your current strength level, training experience, and goals is needed to determine the appropriate weight. Please provide additional details or context about your bench press experience or goals.",
+      "cost": 0.0009224
+    },
+    {
+      "id": "q09",
+      "question": "When does the gym at 17 Main Street open this Sunday?",
+      "answerable": false,
+      "expected_chunks": [],
+      "retrieved": [
+        "currier_2023#1",
+        "acsm_2026#1",
+        "iusca_2021#2"
+      ],
+      "retrieval_hit": null,
+      "status": "abstain",
+      "answer": "The provided documents do not contain information about the gym hours at 17 Main Street. I need specific information about the gym's opening hours on Sunday to answer your question.",
+      "cost": 0.0008944000000000001
+    },
+    {
+      "id": "q10",
+      "question": "How much did I bench last year?",
+      "answerable": false,
+      "expected_chunks": [],
+      "retrieved": [
+        "iusca_2021#1",
+        "currier_2023#3",
+        "acsm_2026#3"
+      ],
+      "retrieval_hit": null,
+      "status": "ask",
+      "answer": "I don't have access to your personal workout records. Could you please provide more details or data about your bench press performance last year?",
+      "cost": 0.0003952
+    }
+  ]
+}

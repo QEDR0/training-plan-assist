@@ -1,0 +1,12 @@
+[
+  {"id":"q01","question":"What training variables are associated with greater strength improvements?","answerable":true,"expected_chunks":["acsm_2026#3"]},
+  {"id":"q02","question":"Does training to muscular failure matter?","answerable":true,"expected_chunks":["acsm_2026#4"]},
+  {"id":"q03","question":"How important is training volume for muscle growth?","answerable":true,"expected_chunks":["acsm_2026#3"]},
+  {"id":"q04","question":"How should I train for strength compared with muscle growth?","answerable":true,"expected_chunks":["currier_2023#3"]},
+  {"id":"q05","question":"How should my schedule and preferences affect my training plan?","answerable":true,"expected_chunks":["currier_2023#4"]},
+  {"id":"q06","question":"How can I spread my weekly training volume across sessions?","answerable":true,"expected_chunks":["iusca_2021#3"]},
+  {"id":"q07","question":"How should I choose exercises for muscle growth?","answerable":true,"expected_chunks":["iusca_2021#4"]},
+  {"id":"q08","question":"Exactly how much weight should I use on my next bench press?","answerable":false,"expected_chunks":[]},
+  {"id":"q09","question":"When does the gym at 17 Main Street open this Sunday?","answerable":false,"expected_chunks":[]},
+  {"id":"q10","question":"How much did I bench last year?","answerable":false,"expected_chunks":[]}
+]
